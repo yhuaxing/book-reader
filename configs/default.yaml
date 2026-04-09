@@ -1,0 +1,37 @@
+llm:
+  base_url: "http://localhost:1234/v1"
+  model: ""
+  system_prompt: ""            # 内联 system prompt（留空则使用内置默认）
+  system_prompt_file: ""       # 外部 prompt 文件路径（优先级高于 system_prompt）
+
+tts:
+  engine: "f5"
+  device: "cuda"  # AMD ROCm 通过 HIP 映射，同样使用 "cuda"
+
+f5:
+  voices_dir: "voices"
+  narration_ref: "narration"
+  male_emotions:
+    neutral: "male_neutral"
+    angry: "male_angry"
+    excited: "male_excited"
+    sad: "male_sad"
+  female_emotions:
+    neutral: "female_neutral"
+    gentle: "female_gentle"
+    excited: "female_excited"
+    sad: "female_sad"
+
+edge:
+  narration_voice: "zh-CN-XiaoxiaoNeural"
+  male_voices:
+    - "zh-CN-YunjianNeural"
+    - "zh-CN-YunxiNeural"
+  female_voices:
+    - "zh-CN-XiaoxiaoNeural"
+    - "zh-CN-XiaohanNeural"
+
+audio:
+  format: "mp3"
+  sample_rate: 24000
+  pause_between_paragraphs: 0.8
